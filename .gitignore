@@ -1,1 +1,29 @@
-.venv
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Testing / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# uv (keep pyproject.toml and uv.lock tracked)
+!pyproject.toml
+!uv.lock
+
+# Streamlit / local caches
+.streamlit/
+.DS_Store
+Thumbs.db
